@@ -1,5 +1,6 @@
 const getMockUsers = (mockUsersService) => async(req, res) => {
     const { totalUsers } = req.body;
+    console.log(totalUsers);
     
     const mockUsers = await mockUsersService.getMockUsers({ totalUsers });
 

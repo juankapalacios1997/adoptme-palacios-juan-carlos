@@ -1,5 +1,6 @@
 const getMockPets = (mockPetsService) => async(req, res) => {
     const { totalPets } = req.body;
+    console.log(totalPets);
     
     const mockUsers = await mockPetsService.getMockPets({ totalPets });
 
