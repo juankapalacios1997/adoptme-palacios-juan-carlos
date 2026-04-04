@@ -1,0 +1,23 @@
+services:
+  app:
+    build: .
+    image: adoptme-app
+    ports:
+      - "3001:3001"
+    env_file:
+      - .env
+    environment:
+      - PORT=${PORT}
+      - MONGO_URL=${MONGO_URL}
+    depends_on:
+      - db
+
+  db:
+    image: mongo:latest
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo_data:/data/db
+
+volumes:
+  mongo_data:

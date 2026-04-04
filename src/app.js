@@ -23,5 +23,8 @@ app.use('/api/users', usersRouter);
 app.use('/api/pets', petsRouter);
 app.use('/api/adoptions', adoptionsRouter);
 app.use('/api/sessions', sessionsRouter);
+app.use('/saludo', (req, res, next) => {
+    res.send('Hola mundo');
+});
 
 app.listen(PORT,()=>console.log(`App listening on ${PORT}`));
