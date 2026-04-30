@@ -50,3 +50,5 @@ app.get('/swagger.json', (req, res) => {
 });
 
 app.listen(PORT,()=>console.log(`App listening on ${PORT}`));
+
+export default app;
